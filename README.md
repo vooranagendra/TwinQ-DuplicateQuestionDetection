@@ -26,8 +26,8 @@ A machine learning project to detect duplicate questions on the **Quora Question
 ## 🛠️ Setup
 ```bash
 # Clone repo
-git clone https://github.com/your-username/duplicate-question-detection.git
-cd duplicate-question-detection
+git clone https://github.com/your-username/TwinQ-DuplicateQuestionDetection.git
+cd TwinQ-DuplicateQuestionDetection
 
 # Install dependencies
 pip install -r requirements.txt
